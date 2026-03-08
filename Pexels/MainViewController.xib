@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="MainViewController" customModule="Pexels" customModuleProvider="target">
+            <connections>
+                <outlet property="imageCollectionView" destination="pu7-KD-NDC" id="rgg-47-bNa"/>
+                <outlet property="searchBar" destination="pk4-Ob-IZt" id="pHQ-Ut-tKy"/>
+                <outlet property="searchHistoryCollectionView" destination="dEn-KA-cfQ" id="zS3-XV-WqP"/>
+                <outlet property="searchHistoryCollectionViewHeightConstraint" destination="WrG-aP-UgV" id="TJV-U8-oCA"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <searchBar contentMode="redraw" placeholder="Search Images" translatesAutoresizingMaskIntoConstraints="NO" id="pk4-Ob-IZt">
+                    <rect key="frame" x="0.0" y="118" width="393" height="56"/>
+                    <textInputTraits key="textInputTraits" autocorrectionType="no"/>
+                    <connections>
+                        <outlet property="delegate" destination="-1" id="doK-gZ-zyE"/>
+                    </connections>
+                </searchBar>
+                <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="dEn-KA-cfQ">
+                    <rect key="frame" x="0.0" y="174" width="393" height="60"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="60" id="WrG-aP-UgV"/>
+                    </constraints>
+                    <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="10" minimumInteritemSpacing="10" id="g7Y-xl-jdE">
+                        <size key="itemSize" width="128" height="128"/>
+                        <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                        <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                        <inset key="sectionInset" minX="8" minY="0.0" maxX="8" maxY="0.0"/>
+                    </collectionViewFlowLayout>
+                </collectionView>
+                <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="pu7-KD-NDC">
+                    <rect key="frame" x="0.0" y="234" width="393" height="550"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="4" id="Xds-Nv-lmq">
+                        <size key="itemSize" width="128" height="128"/>
+                        <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                        <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                        <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                    </collectionViewFlowLayout>
+                </collectionView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="pu7-KD-NDC" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="8kw-Sx-Wxb"/>
+                <constraint firstItem="pk4-Ob-IZt" firstAttribute="trailing" secondItem="fnl-2z-Ty3" secondAttribute="trailing" id="A4j-Vz-TLI"/>
+                <constraint firstItem="pu7-KD-NDC" firstAttribute="top" secondItem="dEn-KA-cfQ" secondAttribute="bottom" id="Dis-P0-DOg"/>
+                <constraint firstItem="pk4-Ob-IZt" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="VRU-sI-y9W"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="pu7-KD-NDC" secondAttribute="trailing" id="ZvA-B7-JPW"/>
+                <constraint firstItem="dEn-KA-cfQ" firstAttribute="top" secondItem="pk4-Ob-IZt" secondAttribute="bottom" id="au8-l0-yvW"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="pu7-KD-NDC" secondAttribute="bottom" id="eSc-2a-8ga"/>
+                <constraint firstItem="dEn-KA-cfQ" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="ivb-m8-WUG"/>
+                <constraint firstItem="pk4-Ob-IZt" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="tvc-ZP-bGC"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="dEn-KA-cfQ" secondAttribute="trailing" id="vzp-Di-t67"/>
+            </constraints>
+            <point key="canvasLocation" x="57" y="20"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
